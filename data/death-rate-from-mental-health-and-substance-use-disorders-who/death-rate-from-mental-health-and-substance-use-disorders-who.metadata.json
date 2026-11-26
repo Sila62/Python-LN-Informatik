@@ -1,0 +1,35 @@
+{
+  "chart": {
+    "title": "Mental health and substance use disorders death rate",
+    "subtitle": "Estimated annual number of deaths from mental health and substance use disorders per 100,000 people. These include alcohol use, drug use, and eating disorders. Figures do not include deaths from suicide, which in some cases are related to these disorders.",
+    "citation": "World Health Organization (2024)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/death-rate-from-mental-health-and-substance-use-disorders-who?v=1&csvType=full&useColumnShortNames=false",
+    "selection": [
+      "Canada",
+      "Russia",
+      "Thailand",
+      "Iraq",
+      "Colombia",
+      "Cambodia"
+    ]
+  },
+  "columns": {
+    "Death rate from mental and substance use disorders among both sexes": {
+      "titleShort": "Death rate from mental and substance use disorders among both sexes",
+      "titleLong": "Death rate from mental and substance use disorders among both sexes",
+      "descriptionShort": "Estimated number of deaths from mental and substance use disorders in both sexes, per 100,000 people.",
+      "shortUnit": "",
+      "unit": "deaths per 100,000 people",
+      "timespan": "2000-2021",
+      "type": "Numeric",
+      "owidVariableId": 969931,
+      "shortName": "death_rate100k__age_group_allages__sex_both_sexes__cause_mental_and_substance_use_disorders",
+      "lastUpdated": "2024-07-30",
+      "citationShort": "World Health Organization (2024) – with major processing by Our World in Data",
+      "citationLong": "World Health Organization (2024) – with major processing by Our World in Data. “Death rate from mental and substance use disorders among both sexes” [dataset]. World Health Organization, “Global Health Estimates” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/969931.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-11-26",
+  "activeFilters": {}
+}
