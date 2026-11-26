@@ -1,2 +1,22 @@
-# Python-LN-Informatik
-Mental health and substance use disorders death rate 2021
+# **Mental Health and Substance Use Disorders**
+
+Leistungsnachweis Python (BMLD Informatik 1)
+
+## **Gruppenmitglieder**
+
+- Yaren Sila Sancar (sancayar@students.zhaw.ch)
+-  Carolina Alves (alvesca1@students.zhaw.ch)
+- Mithuya Uthayarajah (uthaymit@students.zhaw.ch)
+
+## **Projektidee**
+
+In unserem Projekt untersuchen wir die weltweite Sterberate aufgrund psychischer Erkrankungen und substanzbezogener Störungen.
+
+## **Fragestellungen**
+
+- In welchen Ländern war die Sterberate im Jahr 2021 am höchsten?
+- Wie hat sich die Sterberate zwischen 2000 und 2021 entwickelt?
+
+## **Datenquelle**
+
+Our World in Data – World Health Organization (2024).
