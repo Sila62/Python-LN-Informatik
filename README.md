@@ -5,7 +5,7 @@ Leistungsnachweis Python (BMLD Informatik 1)
 ## **Gruppenmitglieder**
 
 - Yaren Sila Sancar (sancayar@students.zhaw.ch)
--  Carolina Alves (alvesca1@students.zhaw.ch)
+- Carolina Alves (alvesca1@students.zhaw.ch)
 - Mithuya Uthayarajah (uthaymit@students.zhaw.ch)
 
 ## **Projektidee**
