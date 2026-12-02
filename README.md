@@ -19,4 +19,4 @@ In unserem Projekt untersuchen wir die weltweite Sterberate aufgrund psychischer
 
 ## **Datenquelle**
 
-Our World in Data – World Health Organization (2024)
+https://ourworldindata.org/grapher/death-rate-from-mental-health-and-substance-use-disorders-who
