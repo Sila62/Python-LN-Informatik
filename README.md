@@ -15,7 +15,7 @@ In unserem Projekt untersuchen wir die weltweite Sterberate aufgrund psychischer
 ## **Fragestellungen**
 
 - In welchen Ländern war die Sterberate im Jahr 2021 am höchsten?
-- Wie hat sich die Sterberate zwischen 2000 und 2021 entwickelt?
+- Wie hat sich die Sterberate zwischen 2000 und 2021 weltweit und in ausgewählten Ländern entwickelt?
 
 ## **Datenquelle**
 
