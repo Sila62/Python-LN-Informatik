@@ -26,8 +26,8 @@ In unserem Projekt untersuchen wir die weltweite Sterberate aufgrund psychischer
 
 ## Dateien
 
-- `analyse.ipynb`: Jupyter Notebook mit der vollständigen Datenanalyse.
-- `data/`: Ordner mit den Rohdaten von Our World in Data.
+- `analyse.ipynb`: Jupyter Notebook mit der vollständigen Datenanalyse
+- `data/`: Ordner mit den Rohdaten von Our World in Data
 
 ## Datenquelle
 
