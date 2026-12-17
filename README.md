@@ -19,10 +19,10 @@ In unserem Projekt untersuchen wir die weltweite Sterberate aufgrund psychischer
 
 ## Struktur: 4 Schritte der Datenanalyse
 
-1. **Daten importieren:** CSV-Datei einlesen und Spalten umbenennen.
-2. **Daten explorieren:** Daten untersuchen und statistische Kennzahlen berechnen.
-3. **Daten analysieren:** Berechnungen zur Beantwortung der Fragestellungen durchführen.
-4. **Darstellung und Plausibilisierung:** Ergebnisse visualisieren, überprüfen und interpretieren.
+1. **Daten importieren:** CSV-Datei einlesen und Spalten umbenennen
+2. **Daten explorieren:** Daten untersuchen und statistische Kennzahlen berechnen
+3. **Daten analysieren:** Berechnungen zur Beantwortung der Fragestellungen durchführen
+4. **Darstellung und Plausibilisierung:** Ergebnisse visualisieren, überprüfen und interpretieren
 
 ## Dateien
 
